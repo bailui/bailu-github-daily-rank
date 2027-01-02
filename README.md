@@ -68,14 +68,14 @@
 
 <!-- DAILY_RANK_START -->
 
-> 更新时间：2027-01-01  ·  免费自动版  ·  带个人观察、项目直达链接和多语言速览
+> 更新时间：2027-01-02  ·  免费自动版  ·  带个人观察、项目直达链接和多语言速览
 
 ### 我的今日观察
 
 今天我会重点看这几个方向：AI 工具是否真的能进入日常工作流，效率工具是否足够简单可用，以及学习资源是否适合长期收藏。
 
 - [openclaw/openclaw](https://github.com/openclaw/openclaw)：我会优先关注这类项目，它可能直接改变写作、编程、整理资料和自动化工作的效率。
-- [affaan-m/ECC](https://github.com/affaan-m/ECC)：我会优先关注这类项目，它可能直接改变写作、编程、整理资料和自动化工作的效率。
+- [vinta/awesome-python](https://github.com/vinta/awesome-python)：我会把它当作资料库收藏，适合慢慢翻。
 - [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)：我会优先关注这类项目，它可能直接改变写作、编程、整理资料和自动化工作的效率。
 
 完整项目与每日归档：[https://github.com/bailui/bailu-github-daily-rank](https://github.com/bailui/bailu-github-daily-rank)
@@ -85,8 +85,8 @@
 
 - **[openclaw/openclaw](https://github.com/openclaw/openclaw)**：我会优先关注这类项目，它可能直接改变写作、编程、整理资料和自动化工作的效率。  
   - 看点：The AI that really does things. Any OS. Any Platform. The lobster way. 🦞
-- **[affaan-m/ECC](https://github.com/affaan-m/ECC)**：我会优先关注这类项目，它可能直接改变写作、编程、整理资料和自动化工作的效率。  
-  - 看点：The agent harness performance optimization system. Skills, instincts, memory, security, an...
+- **[vinta/awesome-python](https://github.com/vinta/awesome-python)**：我会把它当作资料库收藏，适合慢慢翻。  
+  - 看点：The definitive list that answers "I want to do X in Python, which tool should I use?"
 - **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)**：我会优先关注这类项目，它可能直接改变写作、编程、整理资料和自动化工作的效率。  
   - 看点：The agent that grows with you
 
@@ -94,21 +94,21 @@
 
 | 排名 | 项目 | 分类 | 一句话看点 | 语言 | Stars | Forks | 更新 |
 |---:|---|---|---|---|---:|---:|---|
-| 1 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | AI工具 | The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 | TypeScript | 397,222 | 83,352 | 2027-01-01 |
-| 2 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | AI工具 | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first dev... | JavaScript | 332,811 | 48,413 | 2027-01-01 |
-| 3 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | AI工具 | The agent that grows with you | Python | 278,626 | 64,065 | 2027-01-01 |
-| 4 | [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | AI工具 | 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source. | Python | 150,195 | 22,223 | 2027-01-01 |
-| 5 | [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | 效率神器 | Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows | C | 143,368 | 8,817 | 2027-01-01 |
-| 6 | [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) | 学习资源 |  This project is dedicated to collecting high-quality macOS software and organizing them systematically by di... | Swift | 122,199 | 12,196 | 2027-01-01 |
-| 7 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | AI工具 | The best way to control Claude Code, Codex and more from any computer or phone | TypeScript | 119,755 | 19,447 | 2027-01-01 |
-| 8 | [nexu-io/open-design](https://github.com/nexu-io/open-design) | AI工具 | The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websi... | TypeScript | 114,282 | 12,749 | 2027-01-01 |
-| 9 | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | AI工具 | Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings fro... | JavaScript | 92,069 | 16,585 | 2027-01-01 |
-| 10 | [odysseus-dev/odysseus](https://github.com/odysseus-dev/odysseus) | AI工具 | Self-hosted AI workspace. | Python | 97,239 | 2,237 | 2027-01-01 |
-| 11 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | AI工具 | Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and m... | Python | 86,299 | 8,109 | 2027-01-01 |
-| 12 | [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) | AI工具 | OmO: Just type "mass ulw" keyword with your prompt. Now you are the master of graph engineering. | TypeScript | 71,680 | 5,868 | 2027-01-01 |
-| 13 | [webpack/webpack](https://github.com/webpack/webpack) | 效率神器 | A bundler for javascript and friends. Packs many modules into a few bundled assets. Code Splitting allows for ... | JavaScript | 66,020 | 9,512 | 2027-01-01 |
-| 14 | [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) | 图片视频 | Ultralytics YOLO27, YOLO26, YOLO11, YOLOv8 — object detection, instance segmentation, semantic segmentation, i... | Python | 64,666 | 12,191 | 2027-01-01 |
-| 15 | [twentyhq/twenty](https://github.com/twentyhq/twenty) | AI工具 | The open alternative to Salesforce, designed for AI. | TypeScript | 63,013 | 10,631 | 2027-01-01 |
+| 1 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | AI工具 | The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 | TypeScript | 397,279 | 83,375 | 2027-01-02 |
+| 2 | [vinta/awesome-python](https://github.com/vinta/awesome-python) | 效率神器 | The definitive list that answers "I want to do X in Python, which tool should I use?" | Python | 344,175 | 29,297 | 2027-01-02 |
+| 3 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | AI工具 | The agent that grows with you | Python | 278,874 | 64,184 | 2027-01-02 |
+| 4 | [microsoft/generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) | AI工具 | 21 Lessons, Get Started Building with Generative AI | Jupyter Notebook | 126,378 | 68,343 | 2027-01-02 |
+| 5 | [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | 效率神器 | Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows | C | 143,432 | 8,820 | 2027-01-02 |
+| 6 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | AI工具 | Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, com... | TypeScript | 124,921 | 11,107 | 2027-01-02 |
+| 7 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | AI工具 | The best way to control Claude Code, Codex and more from any computer or phone | TypeScript | 120,765 | 19,562 | 2027-01-02 |
+| 8 | [nexu-io/open-design](https://github.com/nexu-io/open-design) | AI工具 | The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websi... | TypeScript | 114,365 | 12,755 | 2027-01-02 |
+| 9 | [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) | AI工具 | 18 Lessons to Get Started Building AI Agents | Jupyter Notebook | 84,679 | 27,801 | 2027-01-02 |
+| 10 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | AI工具 | Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and m... | Python | 86,698 | 8,139 | 2027-01-02 |
+| 11 | [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) | AI工具 | OmO: Just type "mass ulw" keyword with your prompt. Now you are the master of graph engineering. | TypeScript | 71,688 | 5,866 | 2027-01-02 |
+| 12 | [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) | 图片视频 | Ultralytics YOLO27, YOLO26, YOLO11, YOLOv8 — object detection, instance segmentation, semantic segmentation, i... | Python | 64,680 | 12,197 | 2027-01-02 |
+| 13 | [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) | AI工具 | A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undispute... | Python | 61,254 | 5,160 | 2027-01-02 |
+| 14 | [yetone/magpie](https://github.com/yetone/magpie) | AI工具 | Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in ... | Go | 54,266 | 5,210 | 2027-01-02 |
+| 15 | [serhii-londar/open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps) | 学习资源 | 🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps ... | JavaScript | 52,750 | 4,114 | 2027-01-02 |
 
 ### 多语言速览 / Multi-language quick view
 
@@ -118,15 +118,15 @@
 | Rank | Project | Category | Description | My take |
 |---:|---|---|---|---|
 | 1 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | AI Tools | The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 | My take: worth tracking because it may improve writing, coding, research, or automation workflows. |
-| 2 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | AI Tools | The agent harness performance optimization system. Skills, instincts, memory, security, an... | My take: worth tracking because it may improve writing, coding, research, or automation workflows. |
+| 2 | [vinta/awesome-python](https://github.com/vinta/awesome-python) | Productivity | The definitive list that answers "I want to do X in Python, which tool should I use?" | My take: this could become part of a practical daily productivity workflow. |
 | 3 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | AI Tools | The agent that grows with you | My take: worth tracking because it may improve writing, coding, research, or automation workflows. |
-| 4 | [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | AI Tools | 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source. | My take: worth tracking because it may improve writing, coding, research, or automation workflows. |
+| 4 | [microsoft/generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) | AI Tools | 21 Lessons, Get Started Building with Generative AI | My take: worth tracking because it may improve writing, coding, research, or automation workflows. |
 | 5 | [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | Productivity | Microsoft PowerToys is a collection of utilities that supercharge productivity and customi... | My take: this could become part of a practical daily productivity workflow. |
-| 6 | [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) | Learning |  This project is dedicated to collecting high-quality macOS software and organizing them ... | My take: a good project to bookmark and revisit when learning or building a roadmap. |
+| 6 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | AI Tools | Persistent Context Across Sessions for Every Agent –  Captures everything your agent does ... | My take: worth tracking because it may improve writing, coding, research, or automation workflows. |
 | 7 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | AI Tools | The best way to control Claude Code, Codex and more from any computer or phone | My take: worth tracking because it may improve writing, coding, research, or automation workflows. |
 | 8 | [nexu-io/open-design](https://github.com/nexu-io/open-design) | AI Tools | The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motio... | My take: worth tracking because it may improve writing, coding, research, or automation workflows. |
-| 9 | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | AI Tools | Open-source AI job search agent and job finder with a shared map of who's hiring: millions... | My take: worth tracking because it may improve writing, coding, research, or automation workflows. |
-| 10 | [odysseus-dev/odysseus](https://github.com/odysseus-dev/odysseus) | AI Tools | Self-hosted AI workspace. | My take: worth tracking because it may improve writing, coding, research, or automation workflows. |
+| 9 | [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) | AI Tools | 18 Lessons to Get Started Building AI Agents | My take: worth tracking because it may improve writing, coding, research, or automation workflows. |
+| 10 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | AI Tools | Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1,... | My take: worth tracking because it may improve writing, coding, research, or automation workflows. |
 
 </details>
 
@@ -136,15 +136,15 @@
 | 順位 | プロジェクト | カテゴリ | 説明 | 所感 |
 |---:|---|---|---|---|
 | 1 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | AIツール | The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 | 所感：文章作成、開発、調査、自動化の効率を上げる可能性があり、継続的に見たいプロジェクトです。 |
-| 2 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | AIツール | The agent harness performance optimization system. Skills, instincts, memory, security, an... | 所感：文章作成、開発、調査、自動化の効率を上げる可能性があり、継続的に見たいプロジェクトです。 |
+| 2 | [vinta/awesome-python](https://github.com/vinta/awesome-python) | 生産性ツール | The definitive list that answers "I want to do X in Python, which tool should I use?" | 所感：日々の作業フローに入れられる可能性がある実用系ツールです。 |
 | 3 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | AIツール | The agent that grows with you | 所感：文章作成、開発、調査、自動化の効率を上げる可能性があり、継続的に見たいプロジェクトです。 |
-| 4 | [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | AIツール | 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source. | 所感：文章作成、開発、調査、自動化の効率を上げる可能性があり、継続的に見たいプロジェクトです。 |
+| 4 | [microsoft/generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) | AIツール | 21 Lessons, Get Started Building with Generative AI | 所感：文章作成、開発、調査、自動化の効率を上げる可能性があり、継続的に見たいプロジェクトです。 |
 | 5 | [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | 生産性ツール | Microsoft PowerToys is a collection of utilities that supercharge productivity and customi... | 所感：日々の作業フローに入れられる可能性がある実用系ツールです。 |
-| 6 | [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) | 学習リソース |  This project is dedicated to collecting high-quality macOS software and organizing them ... | 所感：学習ロードマップや資料集として保存しておきたいプロジェクトです。 |
+| 6 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | AIツール | Persistent Context Across Sessions for Every Agent –  Captures everything your agent does ... | 所感：文章作成、開発、調査、自動化の効率を上げる可能性があり、継続的に見たいプロジェクトです。 |
 | 7 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | AIツール | The best way to control Claude Code, Codex and more from any computer or phone | 所感：文章作成、開発、調査、自動化の効率を上げる可能性があり、継続的に見たいプロジェクトです。 |
 | 8 | [nexu-io/open-design](https://github.com/nexu-io/open-design) | AIツール | The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motio... | 所感：文章作成、開発、調査、自動化の効率を上げる可能性があり、継続的に見たいプロジェクトです。 |
-| 9 | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | AIツール | Open-source AI job search agent and job finder with a shared map of who's hiring: millions... | 所感：文章作成、開発、調査、自動化の効率を上げる可能性があり、継続的に見たいプロジェクトです。 |
-| 10 | [odysseus-dev/odysseus](https://github.com/odysseus-dev/odysseus) | AIツール | Self-hosted AI workspace. | 所感：文章作成、開発、調査、自動化の効率を上げる可能性があり、継続的に見たいプロジェクトです。 |
+| 9 | [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) | AIツール | 18 Lessons to Get Started Building AI Agents | 所感：文章作成、開発、調査、自動化の効率を上げる可能性があり、継続的に見たいプロジェクトです。 |
+| 10 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | AIツール | Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1,... | 所感：文章作成、開発、調査、自動化の効率を上げる可能性があり、継続的に見たいプロジェクトです。 |
 
 </details>
 
@@ -154,15 +154,15 @@
 | 순위 | 프로젝트 | 카테고리 | 설명 | 의견 |
 |---:|---|---|---|---|
 | 1 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | AI 도구 | The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 | 의견: 글쓰기, 개발, 리서치, 자동화 효율을 높일 수 있어 계속 지켜볼 만합니다. |
-| 2 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | AI 도구 | The agent harness performance optimization system. Skills, instincts, memory, security, an... | 의견: 글쓰기, 개발, 리서치, 자동화 효율을 높일 수 있어 계속 지켜볼 만합니다. |
+| 2 | [vinta/awesome-python](https://github.com/vinta/awesome-python) | 생산성 도구 | The definitive list that answers "I want to do X in Python, which tool should I use?" | 의견: 일상 업무 흐름에 넣어볼 만한 실용 도구입니다. |
 | 3 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | AI 도구 | The agent that grows with you | 의견: 글쓰기, 개발, 리서치, 자동화 효율을 높일 수 있어 계속 지켜볼 만합니다. |
-| 4 | [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | AI 도구 | 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source. | 의견: 글쓰기, 개발, 리서치, 자동화 효율을 높일 수 있어 계속 지켜볼 만합니다. |
+| 4 | [microsoft/generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) | AI 도구 | 21 Lessons, Get Started Building with Generative AI | 의견: 글쓰기, 개발, 리서치, 자동화 효율을 높일 수 있어 계속 지켜볼 만합니다. |
 | 5 | [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | 생산성 도구 | Microsoft PowerToys is a collection of utilities that supercharge productivity and customi... | 의견: 일상 업무 흐름에 넣어볼 만한 실용 도구입니다. |
-| 6 | [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) | 학습 자료 |  This project is dedicated to collecting high-quality macOS software and organizing them ... | 의견: 학습 자료나 로드맵으로 저장해두기 좋습니다. |
+| 6 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | AI 도구 | Persistent Context Across Sessions for Every Agent –  Captures everything your agent does ... | 의견: 글쓰기, 개발, 리서치, 자동화 효율을 높일 수 있어 계속 지켜볼 만합니다. |
 | 7 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | AI 도구 | The best way to control Claude Code, Codex and more from any computer or phone | 의견: 글쓰기, 개발, 리서치, 자동화 효율을 높일 수 있어 계속 지켜볼 만합니다. |
 | 8 | [nexu-io/open-design](https://github.com/nexu-io/open-design) | AI 도구 | The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motio... | 의견: 글쓰기, 개발, 리서치, 자동화 효율을 높일 수 있어 계속 지켜볼 만합니다. |
-| 9 | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | AI 도구 | Open-source AI job search agent and job finder with a shared map of who's hiring: millions... | 의견: 글쓰기, 개발, 리서치, 자동화 효율을 높일 수 있어 계속 지켜볼 만합니다. |
-| 10 | [odysseus-dev/odysseus](https://github.com/odysseus-dev/odysseus) | AI 도구 | Self-hosted AI workspace. | 의견: 글쓰기, 개발, 리서치, 자동화 효율을 높일 수 있어 계속 지켜볼 만합니다. |
+| 9 | [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) | AI 도구 | 18 Lessons to Get Started Building AI Agents | 의견: 글쓰기, 개발, 리서치, 자동화 효율을 높일 수 있어 계속 지켜볼 만합니다. |
+| 10 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | AI 도구 | Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1,... | 의견: 글쓰기, 개발, 리서치, 자동화 효율을 높일 수 있어 계속 지켜볼 만합니다. |
 
 </details>
 
